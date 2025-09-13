@@ -1,4 +1,13 @@
-# Key Milestones and Chronogram
+# Chronogram
+
+Month | Date | Milestone | Description | Deliverable
+-- | -- | -- | -- | --
+2 | September 2025 | Pilot Development | Develop the platform and conduct pilot testing to validate functionality. | Working prototype tested with a small group.
+3 | October 2025 | Risk Model Integration | Implement and calibrate the logistic regression model for dropout prediction. | Integrated and validated risk prediction model.
+4 | November 2025 | Alert and Notification System | Deploy automated alerts and communication channels (email/WhatsApp). | Operational alert/notification service.
+5 | December 2025 | Statistics Service API | Provide access to institutional reports and analytics. | Functional API available for external consumption.
+
+# Key Milestones
 The implementation process is structured around measurable and achievable milestones to ensure progress and accountability:
 
 * Pilot Development (Month 2): Develop the platform and test to validate functionality.
